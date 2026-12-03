@@ -69,7 +69,7 @@ export default function BridalCollectionSection({
         <svg
           viewBox="0 0 1440 74"
           preserveAspectRatio="none"
-          className="block h-[42px] w-full md:h-[35px]"
+          className="block h-[28px] w-full md:h-[40px]"
           aria-hidden="true"
         >
           <path
@@ -79,13 +79,13 @@ export default function BridalCollectionSection({
         </svg>
       </div>
 
-      {/* Main Deep Burgundy Band */}
-      <div className="bg-[#23060a] py-10 md:py-14">
-        <div className="mx-auto grid max-w-[1440px] grid-cols-1 items-stretch gap-8 px-6 md:px-14 lg:grid-cols-[310px_minmax(0,1fr)] xl:grid-cols-[340px_minmax(0,1fr)]">
+      {/* Main Deep Burgundy Band — sized to fit cleanly within 1 viewport */}
+      <div className="bg-[#23060a] py-6 md:py-8 lg:py-10">
+        <div className="mx-auto grid max-w-[1440px] grid-cols-1 items-stretch gap-6 px-6 md:px-14 lg:grid-cols-[290px_minmax(0,1fr)] xl:grid-cols-[310px_minmax(0,1fr)]">
           {/* Left Featured Editorial Card — crossfades with active slider item */}
           <a
             href="#bridal-collection"
-            className="group relative flex min-h-[290px] overflow-hidden bg-[#3a090e] shadow-[0_24px_48px_rgba(0,0,0,0.45)] sm:min-h-[360px] lg:min-h-[430px]"
+            className="group relative flex min-h-[280px] overflow-hidden bg-[#3a090e] shadow-[0_24px_48px_rgba(0,0,0,0.45)] sm:min-h-[340px] lg:h-[415px] lg:min-h-0"
           >
             {BRIDAL_PRODUCTS.map((item, idx) => (
               <img
@@ -140,7 +140,7 @@ export default function BridalCollectionSection({
         <svg
           viewBox="0 0 1440 74"
           preserveAspectRatio="none"
-          className="block h-[42px] w-full md:h-[35px]"
+          className="block h-[28px] w-full md:h-[42px]"
           aria-hidden="true"
         >
           <path

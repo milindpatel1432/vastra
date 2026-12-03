@@ -101,10 +101,11 @@ export default function TrendSeasonalSection({
   return (
     <section
       aria-label="Trend of the Day and Seasonal Special"
-      className="w-full bg-[#faf8f5] py-14 md:py-20">
+      className="w-full bg-[#faf8f5] py-12 md:py-16">
       <div className="space-y-14 md:space-y-16">
         {/* <SplitOfferCarousel
           id="trend-of-the-day"
+          eyebrow="MOST COVETED TODAY"
           title="Trend of the Day"
           items={TREND_OF_THE_DAY}
           accentTone="dark"
@@ -113,6 +114,7 @@ export default function TrendSeasonalSection({
 
         <SplitOfferCarousel
           id="seasonal-special"
+          eyebrow="CURATED SEASONAL PICKS"
           title="Seasonal Special"
           items={SEASONAL_SPECIAL}
           accentTone="gold"

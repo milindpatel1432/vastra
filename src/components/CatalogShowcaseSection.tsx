@@ -322,8 +322,8 @@ export default function CatalogShowcaseSection({
   }
 
   return (
-    <section className="relative w-full bg-[#faf8f5] pt-14 pb-20 md:pt-20 md:pb-24">
-      <div className="space-y-16 md:space-y-20">
+    <section className="relative w-full bg-[#faf8f5] py-12 md:py-16">
+      <div className="space-y-14 md:space-y-16">
         <ProductRow
           id="new-arrivals"
           eyebrow="FRESH FROM THE LOOM"

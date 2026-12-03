@@ -41,10 +41,10 @@ export default function FooterSection() {
     <footer
       id="footer"
       aria-label="VASTRA Brand Footer"
-      className="relative w-full overflow-hidden bg-[#f8f6f2] text-[#1c1816]"
+      className="relative w-full overflow-hidden bg-[#faf8f5] text-[#1c1816]"
     >
       {/* Top Editorial Columns */}
-      <div className="relative z-20 mx-auto max-w-[1440px] px-6 pt-8 pb-2 md:px-14 md:pt-10 md:pb-3">
+      <div className="relative z-20 mx-auto max-w-[1440px] px-6 pt-10 pb-2 md:px-14 md:pt-12 md:pb-3">
         <div className="grid grid-cols-1 gap-7 md:grid-cols-2 lg:grid-cols-[1.2fr_0.75fr_0.75fr_0.85fr_1.45fr]">
           {/* Brand Column */}
           <div className="text-left">
@@ -168,10 +168,10 @@ export default function FooterSection() {
             className="block h-[220px] w-full object-cover object-center sm:h-[280px] md:h-[330px] lg:h-[370px]"
           />
 
-          {/* Seamless top fade into #f8f6f2 background */}
+          {/* Seamless top fade into #faf8f5 background */}
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-x-0 top-0 h-10 bg-gradient-to-b from-[#f8f6f2] via-[#f8f6f2]/75 to-transparent sm:h-16"
+            className="pointer-events-none absolute inset-x-0 top-0 h-10 bg-gradient-to-b from-[#faf8f5] via-[#faf8f5]/75 to-transparent sm:h-16"
           />
 
           {/* Subtle bottom contrast wash for copyright legibility */}

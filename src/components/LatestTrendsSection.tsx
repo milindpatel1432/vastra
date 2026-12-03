@@ -54,7 +54,7 @@ export default function LatestTrendsSection() {
     <section
       id="latest-trends"
       aria-labelledby="latest-trends-heading"
-      className="w-full overflow-hidden bg-[#f8f6f2] py-16 md:py-24"
+      className="w-full overflow-hidden bg-[#faf8f5] py-12 md:py-16"
     >
       <div className="mx-auto grid max-w-[1440px] grid-cols-1 items-center gap-12 px-6 md:px-14 lg:grid-cols-[300px_minmax(0,1fr)_270px] xl:grid-cols-[320px_minmax(0,1fr)_290px]">
         {/* Left Column: Explore Collection Pill + LATEST TRENDS + Discover Now + Stories Behind The Drape */}

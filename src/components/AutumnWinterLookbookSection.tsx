@@ -243,15 +243,15 @@ export default function AutumnWinterLookbookSection({
     <section
       id="lookbook-2026"
       aria-label="Interactive Saree Lookbook"
-      className="relative w-full overflow-hidden bg-[#f7f6f4] py-12 md:py-16"
+      className="relative w-full overflow-hidden bg-[#faf8f5] py-12 md:py-16"
     >
       {/* Subtle full-width studio radial warmth */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_40%_45%,rgba(255,255,255,0.92),transparent_62%)]"
+        className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_40%_45%,rgba(255,255,255,0.85),transparent_62%)]"
       />
 
-      <div className="relative mx-auto grid max-w-[1400px] grid-cols-1 items-center gap-8 px-6 md:px-12 lg:grid-cols-[155px_minmax(0,1.05fr)_minmax(0,1fr)] xl:grid-cols-[175px_minmax(0,1.12fr)_490px]">
+      <div className="relative mx-auto grid max-w-[1440px] grid-cols-1 items-center gap-8 px-6 md:px-14 lg:grid-cols-[155px_minmax(0,1.05fr)_minmax(0,1fr)] xl:grid-cols-[175px_minmax(0,1.12fr)_490px]">
         {/* Column 1: "Change look" + Top Framed Card + Unboxed Cutouts + "New Drop 2026" */}
         <div className="relative z-10 flex flex-col items-center justify-between gap-4 lg:h-[570px] lg:items-start">
           <div className="flex flex-col items-center lg:items-start">

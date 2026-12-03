@@ -87,13 +87,13 @@ export default function WorthAttentionSection() {
     <section
       id="worth-attention"
       aria-labelledby="worth-attention-heading"
-      className="w-full bg-[#faf8f5] py-16 md:py-22"
+      className="w-full bg-[#faf8f5] py-12 md:py-16"
     >
       <div className="mx-auto max-w-[1440px] px-6 md:px-14">
         {/* Header matching video 00:32–00:34 */}
-        <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
+        <div className="mb-7 flex flex-wrap items-end justify-between gap-4 md:mb-8">
           <div>
-            <p className="mb-1.5 text-[9.5px] font-semibold uppercase tracking-[0.24em] text-[#8d8279]">
+            <p className="mb-1.5 text-[10px] font-semibold uppercase tracking-[0.22em] text-[#8d8279]">
               CURRENT OFFERS
             </p>
             <h2

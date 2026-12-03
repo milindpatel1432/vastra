@@ -63,7 +63,7 @@ const SIGNATURE_SAREES: FanCard[] = [
 export default function WovenSignaturesSection() {
   return (
     <FanGallery
-      className="bg-[#f8f6f2]"
+      className="bg-[#faf8f5]"
       eyebrow="THE CRAFT SIGNATURES"
       title={
         <>

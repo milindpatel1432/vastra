@@ -1,13 +1,20 @@
 .six-moods-section {
   position: relative;
   width: 100%;
-  background: linear-gradient(180deg, #f4f7fb 0%, #eef2f7 100%);
-  color: #15171c;
-  padding: clamp(72px, 9vw, 128px) clamp(20px, 5vw, 64px);
+  background: #faf8f5;
+  color: #1c1816;
+  padding: clamp(52px, 5.5vw, 72px) 24px;
+}
+
+@media (min-width: 768px) {
+  .six-moods-section {
+    padding-left: 56px;
+    padding-right: 56px;
+  }
 }
 
 .six-moods-container {
-  max-width: 1320px;
+  max-width: 1328px;
   margin: 0 auto;
 }
 
@@ -15,8 +22,8 @@
   display: flex;
   align-items: flex-end;
   justify-content: space-between;
-  gap: 24px 40px;
-  margin-bottom: clamp(36px, 4.5vw, 56px);
+  gap: 20px 40px;
+  margin-bottom: 32px;
   flex-wrap: wrap;
 }
 
@@ -28,11 +35,11 @@
 
 .six-moods-eyebrow {
   font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
-  font-size: 0.7rem;
+  font-size: 10px;
   font-weight: 600;
-  letter-spacing: 0.24em;
+  letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: #6b7280;
+  color: #8d8279;
 }
 
 .six-moods-title-row {

@@ -238,7 +238,7 @@ export function FanGallery({
     <section
       ref={ref}
       className={cn(
-        "w-full overflow-hidden bg-[#f8f6f2] pt-20 pb-16 md:pt-24 md:pb-20",
+        "w-full overflow-hidden bg-[#faf8f5] py-12 md:py-16",
         className,
       )}
     >
@@ -268,7 +268,7 @@ export function FanGallery({
         onPointerMove={onPointerMove}
         onPointerUp={onPointerUp}
         onPointerCancel={onPointerUp}
-        className="relative mx-auto mt-12 w-full cursor-grab touch-pan-y select-none outline-none active:cursor-grabbing md:mt-14"
+        className="relative mx-auto mt-8 w-full cursor-grab touch-pan-y select-none outline-none active:cursor-grabbing md:mt-10"
         style={{ ...style, height: geo.h }}
       >
         {cards.map((c, i) => (

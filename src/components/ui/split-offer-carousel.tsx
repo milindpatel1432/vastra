@@ -17,6 +17,7 @@ export interface SplitOfferItem {
 
 interface SplitOfferCarouselProps {
   id: string
+  eyebrow?: string
   title: string
   items: SplitOfferItem[]
   accentTone?: "dark" | "gold"
@@ -119,6 +120,7 @@ function SplitOfferCard({
 
 export function SplitOfferCarousel({
   id,
+  eyebrow,
   title,
   items,
   accentTone = "dark",
@@ -139,10 +141,17 @@ export function SplitOfferCarousel({
 
   return (
     <div id={id} className={cn("mx-auto max-w-[1440px] px-6 md:px-14", className)}>
-      <div className="mb-6 flex items-center justify-between gap-4">
-        <h2 className="font-serif text-[clamp(26px,3vw,36px)] font-normal leading-none tracking-[-0.02em] text-[#1c1816]">
-          {title}
-        </h2>
+      <div className="mb-7 flex items-end justify-between gap-4">
+        <div>
+          {eyebrow && (
+            <p className="mb-1.5 text-[10px] font-semibold uppercase tracking-[0.22em] text-[#8d8279]">
+              {eyebrow}
+            </p>
+          )}
+          <h2 className="font-serif text-[clamp(28px,3.2vw,42px)] font-normal leading-none tracking-[-0.02em] text-[#1c1816]">
+            {title}
+          </h2>
+        </div>
 
         <div className="flex items-center gap-1.5">
           <button
