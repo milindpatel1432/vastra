@@ -1,0 +1,158 @@
+.six-moods-section {
+  position: relative;
+  width: 100%;
+  background: linear-gradient(180deg, #f4f7fb 0%, #eef2f7 100%);
+  color: #15171c;
+  padding: clamp(72px, 9vw, 128px) clamp(20px, 5vw, 64px);
+}
+
+.six-moods-container {
+  max-width: 1320px;
+  margin: 0 auto;
+}
+
+.six-moods-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px 40px;
+  margin-bottom: clamp(36px, 4.5vw, 56px);
+  flex-wrap: wrap;
+}
+
+.six-moods-title-block {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.six-moods-eyebrow {
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: #6b7280;
+}
+
+.six-moods-title-row {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.six-moods-heading {
+  margin: 0;
+  font-family: 'Barlow Condensed', system-ui, sans-serif;
+  font-size: clamp(2.8rem, 5.2vw, 4.6rem);
+  font-weight: 800;
+  line-height: 0.92;
+  letter-spacing: -0.01em;
+  color: #16181d;
+}
+
+.six-moods-script {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-style: italic;
+  font-weight: 500;
+  font-size: clamp(1.15rem, 1.9vw, 1.55rem);
+  color: #7c8594;
+  letter-spacing: 0.01em;
+}
+
+.six-moods-description {
+  margin: 0;
+  max-width: 340px;
+  text-align: right;
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: #5b6370;
+}
+
+.six-moods-rail {
+  display: flex;
+  gap: clamp(14px, 1.5vw, 22px);
+  overflow-x: auto;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.six-moods-rail::-webkit-scrollbar {
+  display: none;
+}
+
+.six-moods-card {
+  flex: 0 0 clamp(170px, 16.5vw, 214px);
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+}
+
+.six-moods-arch {
+  width: 100%;
+  aspect-ratio: 3 / 4.1;
+  border-top-left-radius: 999px;
+  border-top-right-radius: 999px;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+  overflow: hidden;
+  background: #dde3ec;
+  box-shadow: 0 14px 32px rgba(17, 24, 39, 0.08);
+  transition: transform 380ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 380ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.six-moods-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+  transition: transform 520ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.six-moods-card:hover .six-moods-arch {
+  transform: translateY(-6px);
+  box-shadow: 0 22px 44px rgba(17, 24, 39, 0.14);
+}
+
+.six-moods-card:hover .six-moods-img {
+  transform: scale(1.06);
+}
+
+.six-moods-caption {
+  margin-top: 14px;
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  text-align: center;
+  color: #5b6370;
+  transition: color 240ms ease;
+}
+
+.six-moods-card:hover .six-moods-caption {
+  color: #16181d;
+}
+
+@media (max-width: 640px) {
+  .six-moods-header {
+    align-items: flex-start;
+  }
+
+  .six-moods-description {
+    text-align: left;
+    max-width: 100%;
+  }
+
+  .six-moods-card {
+    flex: 0 0 clamp(148px, 42vw, 185px);
+  }
+}

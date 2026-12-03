@@ -1,0 +1,312 @@
+.burger-hero-wrapper {
+  width: 100%;
+  background: #0b0b0b;
+  color: #ffffff;
+}
+
+.burger-hero-loader {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  background: #0b0b0b;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.burger-hero-loader-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #ff9f1c;
+}
+
+.burger-hero-loader-track {
+  width: min(260px, 70vw);
+  height: 3px;
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.burger-hero-loader-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #ff5400, #ff9f1c);
+  border-radius: 999px;
+  transition: width 120ms ease-out;
+}
+
+.burger-hero-section {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  background: #0b0b0b;
+}
+
+.burger-hero-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: translateZ(0);
+  will-change: contents;
+}
+
+.burger-hero-scrim {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    rgba(11, 11, 11, 0.78) 0%,
+    rgba(11, 11, 11, 0.44) 45%,
+    rgba(11, 11, 11, 0) 76%
+  );
+  will-change: opacity;
+}
+
+.burger-hero-overlay {
+  position: absolute;
+  left: 7%;
+  top: 50%;
+  transform: translateY(-50%);
+  max-width: 480px;
+  width: calc(100% - 14%);
+  z-index: 2;
+  will-change: opacity, transform;
+}
+
+.burger-hero-eyebrow {
+  display: inline-block;
+  margin-bottom: 14px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #ff9f1c;
+}
+
+.burger-hero-title {
+  margin: 0 0 18px;
+  font-family: 'Newsreader', 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(2.85rem, 4.4vw, 4.2rem);
+  font-weight: 400;
+  line-height: 1.04;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+  text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35);
+}
+
+.burger-hero-title-italic {
+  font-style: italic;
+  font-weight: 400;
+}
+
+.burger-hero-subtitle {
+  margin: 0 0 28px;
+  font-size: 1.08rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.86);
+}
+
+.burger-hero-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 30px;
+  border: none;
+  border-radius: 10px;
+  background: #ff5400;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  transition: transform 180ms ease, background-color 180ms ease, box-shadow 180ms ease;
+  box-shadow: 0 12px 28px rgba(255, 84, 0, 0.35);
+}
+
+.burger-hero-cta:hover {
+  background: #ff6a1f;
+  transform: translateY(-2px);
+  box-shadow: 0 16px 34px rgba(255, 84, 0, 0.45);
+}
+
+.burger-hero-cta:active {
+  transform: translateY(0);
+}
+
+.burger-hero-cta:focus-visible {
+  outline: 2px solid #ff9f1c;
+  outline-offset: 3px;
+}
+
+.burger-hero-scroll-hint {
+  position: absolute;
+  left: 50%;
+  bottom: 24px;
+  transform: translateX(-50%);
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  pointer-events: none;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
+  will-change: opacity, transform;
+}
+
+.burger-hero-scroll-line {
+  width: 1px;
+  height: 28px;
+  background: linear-gradient(180deg, rgba(255, 159, 28, 0.9), rgba(255, 159, 28, 0));
+}
+
+.signature-menu-section {
+  min-height: 100vh;
+  background: #121212;
+  padding: 96px 7%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.signature-menu-inner {
+  max-width: 1120px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.signature-menu-eyebrow {
+  display: inline-block;
+  margin-bottom: 12px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #ff9f1c;
+}
+
+.signature-menu-heading {
+  margin: 0 0 14px;
+  font-size: clamp(2.1rem, 4vw, 3rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+}
+
+.signature-menu-lead {
+  margin: 0 0 48px;
+  max-width: 560px;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.signature-menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.signature-menu-card {
+  background: #1a1a1a;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: border-color 180ms ease, transform 180ms ease;
+}
+
+.signature-menu-card:hover {
+  border-color: rgba(255, 159, 28, 0.45);
+  transform: translateY(-3px);
+}
+
+.signature-menu-card-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.signature-menu-card h3 {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.signature-menu-price {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #ff9f1c;
+  white-space: nowrap;
+}
+
+.signature-menu-card p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.68);
+}
+
+@media (max-width: 768px) {
+  .burger-hero-overlay {
+    left: 6%;
+    top: 47%;
+    width: calc(100% - 12%);
+  }
+
+  .burger-hero-title {
+    font-size: clamp(2.1rem, 8vw, 2.75rem);
+  }
+
+  .burger-hero-subtitle {
+    font-size: 0.96rem;
+    margin-bottom: 22px;
+  }
+
+  .burger-hero-cta {
+    padding: 12px 24px;
+    font-size: 0.92rem;
+  }
+
+  .burger-hero-scrim {
+    background: linear-gradient(
+      180deg,
+      rgba(11, 11, 11, 0.3) 0%,
+      rgba(11, 11, 11, 0.72) 50%,
+      rgba(11, 11, 11, 0.86) 100%
+    );
+  }
+}
+
+@media (max-width: 480px) {
+  .burger-hero-overlay {
+    top: 44%;
+  }
+
+  .burger-hero-eyebrow {
+    font-size: 0.7rem;
+    margin-bottom: 10px;
+  }
+
+  .burger-hero-scroll-hint {
+    bottom: 16px;
+    font-size: 0.65rem;
+  }
+}
